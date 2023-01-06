@@ -22,8 +22,8 @@ Information that an XML file contains -
 ## Two benefits of using XML
 
 ### Benefits of using XML over HTML
-XML and [HTML](https://www.javatpoint.com/what-is-html) both are markup language but both are different and have different functions. Here, HTML is designed to display the data, mainly pointing on how data is presented where as XML is designed to carry data, mainly pointing on what data is. 
-HTML tags are predefined where as in XML, there is no predefined tags. Author needs to define the tags.
+XML and [HTML](https://www.javatpoint.com/what-is-html) both are markup languages but both are different and have different functions. Here, HTML is designed to display the data, mainly pointing to how data is presented where as XML is designed to carry data, mainly pointing to what data is. 
+HTML tags are predefined whereas, in XML, there are no predefined tags. The author needs to define the tags.
 
 E.g- Example of HTML 
 
@@ -48,13 +48,13 @@ Example of XML
 `</Myname>`
 
 ### XML simplifies tasks
-Different computers contains different data in incompatible formats, which makes exchanging of data a time-consuming task, specially for web developres(in case where data needs to be transported from a system to a upgrade system). This process requires conversion of huge amount of data to an upgraded version, which may result as data loss. 
+Different computers contain different data in incompatible formats, which makes exchanging data a time-consuming task, especially for web developers (in the case where data needs to be transported from a system to an upgrade system). This process requires conversion of the huge amounts of data to an upgraded version, which may result in data loss. 
 
-In case of XML, data is stored in a text format which provides a software and hardware independent process of storing, sharing or transporting the data.
+In the case of XML, data is stored in a text format which provides a software and hardware-independent process of storing, sharing, or transporting the data.
 
-Using XML file format, it is also possible to expand or upgarde the data to a new operating system, application or brower without any data loss.
+Using XML file format, it is also possible to expand or upgrade the data to a new operating system, application, or browser without any data loss.
 
-XML file formats are understood by all kinds of reading machines like computers, voice machines people etc. This makes data sharing and transporting more compatible. _(importance of using XML file format)_
+XML file formats are understood by all kinds of reading machines like computers, voice machines people, etc. This makes data sharing and transporting more compatible. _(importance of using XML file format)_
 
 ## XML-How to use
 
@@ -62,7 +62,7 @@ XML is used to separate data from presentation. It has no information about how 
 
 XML file formats are also used for web development.
 
-XML file can be read by a few Javascript code which helps in updating data on any HTML page.
+XML files can be read by a few Javascript codes which help in updating data on any HTML page.
 
 XML coding format
 
@@ -118,4 +118,4 @@ E.g-
 
 ### Conclusion
 
-Xml files are machine readable. It helps in sharing and transporting the data across internet. For software developers, it is required to have a good knowledge and understanding of XML. It is extensible and self descriptive.
+XML files are machine-readable. It helps in sharing and transporting data across the internet. For software developers, it is required to have a good knowledge and understanding of XML. It is extensible and self-descriptive.
